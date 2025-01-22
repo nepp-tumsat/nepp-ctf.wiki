@@ -19,6 +19,8 @@ NePP CTFサーバークラスタの概要となるアーキテクチャ図は以
 ## Deployment (nepp-ctf-server-deployment)
 [Deployment](https://kubernetes.io/ja/docs/concepts/workloads/controllers/deployment/) はKubernetesにおけるリソースの最小単位でありアプリケーションの実体となる [Pod](https://kubernetes.io/ja/docs/concepts/workloads/pods/) のデプロイについて扱います。
 
+アプリケーションは事前にビルドされたコンテナイメージを指定し展開します。コンテナイメージの指定は `spec.template.spec.containers.image` です。
+
 最もわかりやすいAPIは `spec.replicas` となっており、Deploymentの管理下で水平スケーリングさせるPodの個数（レプリカ数）を指定します。2025年1月現在、NePP CTFのレプリカ数は1です。
 
 ## Service (nepp-ctf-server-service)
