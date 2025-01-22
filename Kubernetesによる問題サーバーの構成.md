@@ -6,7 +6,7 @@ NePP CTF問題サーバーに求められる非機能要件は初期構築時現
 
 詳しくは [概要 | Kubernetes](https://kubernetes.io/ja/docs/concepts/overview/) を参照してください。
 
-TODO: GKE（GCP）のWikiへのリンクを貼る
+またKubernetesは実行環境とセットで利用しますが、NePP CTFではGCP上で実行しています。 [GCP(GKE)による問題サーバーの構築](https://github.com/nepp-tumsat/nepp-ctf/wiki/GCP(GKE)%E3%81%AB%E3%82%88%E3%82%8B%E5%95%8F%E9%A1%8C%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E6%A7%8B%E7%AF%89)
 
 # Kubernetesクラスタ構成について
 
@@ -35,7 +35,7 @@ NePP CTFサーバークラスタの概要となるアーキテクチャ図は以
 
 Gateway APIではHTTPRoute(`server/k8s/bases/httproute.yaml`)によってHTTPリクエストのルーティングを行いますが、複数のServiceをルーティング別に指定可能です。
 
-NePP CTFではその他のHTTPS化対応や静的IPアドレス指定をGateway APIで行なっていますが、GCP上のGKEの機能と多く連携しているため詳しくはTODOで説明します。
+NePP CTFではその他のHTTPS化対応や静的IPアドレス指定をGateway APIで行なっていますが、GCP上のGKEの機能と多く連携しているため詳しくは [GCP(GKE)による問題サーバーの構築](https://github.com/nepp-tumsat/nepp-ctf/wiki/GCP(GKE)%E3%81%AB%E3%82%88%E3%82%8B%E5%95%8F%E9%A1%8C%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E6%A7%8B%E7%AF%89) で説明します。
 
 # Kustomize
 Kubernetesマニフェスト群の管理に広く利用されているのが [Kustomize](https://kustomize.io/) でNePP CTFでも採用しています。これにより `gcloud auth login` 等のGCPセットアップが済んでいると `kubectl apply -k .` コマンド一発で全てのリソースを適用可能です。
