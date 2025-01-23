@@ -12,7 +12,7 @@ NePP CTF問題サーバーに求められる非機能要件は初期構築時現
 
 NePP CTFサーバークラスタの概要となるアーキテクチャ図は以下です
 
-![](https://raw.githubusercontent.com/nepp-tumsat/nepp-ctf/3a7228167f39423ab859f015194f713f3554a1a2/assets/system-architecture.svg)
+![](https://raw.githubusercontent.com/nepp-tumsat/nepp-ctf/3a7228167f39423ab859f015194f713f3554a1a2/assets/kubernetes-cluster-architecture.svg)
 
 これから説明する各コンポーネントは `server/k8s/bases/` ディレクトリ下に宣言的に記述されています。
 
